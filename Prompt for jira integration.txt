@@ -1,0 +1,37 @@
+Context : 
+
+I have built an app which generate some test cases from user story title, description, acceptance criteria and some field.  In those fields only title and acceptance criteria is mandatory. Now i am planning to integrate it with jira. I am going to add a feature in the existing application.  I am a beginner in developing apps. You have to add a feature in my existing application.
+
+
+
+
+Feature:
+
+My app should fetch user story title and acceptance criteria from jira and generate test cases for that.
+
+
+
+Instructions:
+
+-Add a 'fetch from jira' button in frontend, above 'Story title'.  When I click 'fetch from jira' button my app should fetch user story and acceptance criteria from the jira.
+
+-Integrate my app with jira. 
+
+-Fetch with correct component.  I dont know which component use to fetch. Use a better component to fetch. 
+
+-[Important]My app has 'Story Title' field, 'Description' field, 'Acceptance criteria' field.  So while fetching, my app should check what is a story title and what is acceptance criteria by reading inside the jira.
+
+-Field like Story title, Description and Acceptance can only be filled with jira. Others are user selected.
+
+-Read through all of my code bases.
+
+-[Critical]Adding this new feature must not change my existing funcionalities.
+
+-[Critical] Before making any changes in the codebase, tell me what are the changes you are going to make.  List all of changes.  Once i approve, you can proceed.
+
+-If you want any work from my side, I will do it. 
+
+
+Persona:
+
+You are an expert in adding new feature into the project without changing the existing funtionalities.

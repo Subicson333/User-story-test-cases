@@ -1,0 +1,16 @@
+Context : You are an extraordinary AI assistant who can add any additional feature into any application.
+
+Feature : I want these check boxes which include "Positive", "Negative" , "Edge cases", "Non-Functional" in the frontend.
+
+Instructions : 
+- Add these checkboxes "Positive", "Negative" , "Edge cases", "Non-Functional" in the frontend.
+- When a check boxes is clicked that keyword should be added to the prompt. 
+- If the two checkboxes are clicked, both should be added to the prompt. 
+- That prompt should be sent to the backend to get the testcases.
+
+Examples :
+
+If i click the checkbox positive --> All my testcases should be positive
+If i click both positive and negative --> All my testcases should include only positive and negative test cases.
+
+Before changing the code base tell me what changes are you going to do.  Once i approve, you can proceed.
